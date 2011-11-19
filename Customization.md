@@ -1,5 +1,11 @@
 # Customization
 
+# The **master** branch
+
+TODO
+
+# The **experimental** branch
+
 ## ~/.vimrc.before
 
 You can use the file located at `~/.vimrc.before`, this file is sourced
