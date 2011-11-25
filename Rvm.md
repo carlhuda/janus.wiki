@@ -26,7 +26,7 @@ function define_vim_wrappers()
   )
 
   for cmd in ${vim_commands[@]}; do
-    cmd_path=`/usr/bin/env which --skip-alias --skip-functions -- ${cmd} 2> /dev/null`
+    cmd_path=`/usr/bin/env which -a vim 2>/dev/null | grep '^/'`
     if [ -x ${cmd_path} ]; then
       eval "function ${cmd} () { unset GEM_HOME; unset GEM_PATH; $cmd_path \$@ }"
     fi
