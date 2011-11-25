@@ -22,12 +22,14 @@ function define_vim_wrappers()
 {
   vim_commands=(
     eview evim gview gvim gvimdiff gvimtutor rgview
-    rgvim rview rvim vim vimdiff vimtutor xxd
+    rgvim rview rvim vim vimdiff vimtutor xxd mvim
   )
 
   for cmd in ${vim_commands[@]}; do
-    cmd_path=`/usr/bin/env which --skip-alias --skip-functions -- ${cmd}`
-    eval "function ${cmd} () { unset GEM_HOME; unset GEM_PATH; $cmd_path \$@ }"
+    cmd_path=`/usr/bin/env which --skip-alias --skip-functions -- ${cmd} 2> /dev/null`
+    if [ -x ${cmd_path} ]; then
+      eval "function ${cmd} () { unset GEM_HOME; unset GEM_PATH; $cmd_path \$@ }"
+    fi
   done
 }
 ```
