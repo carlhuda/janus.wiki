@@ -3,7 +3,7 @@
 ## Installation
 
 - Please make sure all [[Pre-requisites]] are met before continuing
-- Please use our automatic installer, what it does is, it checks your home directory for the presence of .vim .vimrc and .gvimrc files, it they exists, it will adds `.old` to the file names, then it clones `janus` and runs rake from withing Janus folder.
+- Please use our automatic installer. It checks your home directory for the presence of .vim .vimrc and .gvimrc files. If they exist, it adds `.old` to the file names, then clones `janus` and runs rake from withinn the Janus folder.
 
 ```bash
 $ curl https://raw.github.com/carlhuda/janus/master/bootstrap.sh -o- | sh
