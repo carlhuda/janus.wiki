@@ -10,7 +10,7 @@ loading the gem from that folder instead of the rubygems default folder.
 Unless someone come up with a better solution, the only reasonable
 solution I was able to find is to wrap **vim** and all the aliases with
 a function that unset these environment variables, here's a function
-that does this which you can add to your .bashrc (do not forget to call
+that does this which you can add to your .bashrc or .zshrc (do not forget to call
 it after defining it!)
 
 ```bash
@@ -32,4 +32,10 @@ function define_vim_wrappers()
     fi
   done
 }
+```
+
+Call it with
+
+```bash
+define_vim_wrappers
 ```
