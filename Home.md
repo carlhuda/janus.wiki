@@ -10,3 +10,9 @@ $ curl https://raw.github.com/carlhuda/janus/master/bootstrap.sh -o- | sh
 ```
 
 - If you want to customize Janus, you might want to read the [[Customization]] page.
+
+## Using
+
+### Rvm
+
+If you're using RVM, then please follow the [[Rvm]] wiki page
