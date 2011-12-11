@@ -19,7 +19,7 @@ changing the `mapleader`, the `mapleader` won't have any effect on them.
 
 ## ~/.vimrc.after
 
-`~/.vimrc.after` is loaded after Janus and all other plugins
+`~/.vimrc.after` is loaded after Janus but before other plugins
 are loaded. This allows you to override anything set by Janus or 
 any plugin.
 
@@ -29,26 +29,21 @@ liking, setting the colorscheme, changing the `encoding` or the
 
 ## Adding a new plugin, color-scheme, ...
 
-To add a new plugin, a new color-scheme or anything else use git sub-modules.
-You should only use the __custom__ group located at __janus/vim/custom__
-for your custom stuff.
+If you would like to add a new plugin, color scheme, or anything else,
+you can add it as a plugin to a `~/.janus` folder. This custom group
+will be loaded before any other group, except of course the __core__
+group. This will ensure that your version of any already-installed
+plugin will be loaded instead. If you have a new version (or another
+fork) of a plugin, just add it to your `~/.janus` folder and it will be
+loaded first.
+
+Keeping the `~/.janus` folder separate from the janus checkout in `.vim`
+lets you manage this folder of your own customizations separately,
+making it easier to duplicate your setup on multiple machines.
 
 Even if not every vim-script hosted on `vim.org` has a git repository
 (by the author or a mirror), you can easily get a git repository for it
 using [Vim-scripts Github mirror](https://github.com/vim-scripts).
-
-The custom group will be loaded before any other group, except of course
-the __core__ group. This will ensure that your version of any
-already-installed plugin will be loaded instead. If you
-have a new version (or another fork) of a plugin, just add it to your
-__custom__ folder and it will be loaded first.
-
-**WARNING**: Any **uncommited** file inside the **janus** folder and
-outside the `custom` folder will be removed the next time your run
-`rake`. Make sure to either put them in the custom folder, or entirely
-outside the janus folder or commit them with Git. We clean the janus
-folder in case we replace a manually installed plugin (using rake tasks)
-with a submodule.
 
 ## Disabling a plugin
 
@@ -88,7 +83,6 @@ endfunction
 Disabling a plugin in `~/.vimrc.before` example:
 
 ```vim
-
 " Disable command-t because I don't like it, but keep the bindings to remind me
 call janus#disable_plugin('command-t', "I don't like it")
 
