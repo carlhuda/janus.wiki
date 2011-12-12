@@ -7,7 +7,7 @@ for the most comfortable experience, use the gui version of ViM. Linux
 users should install `gvim`, OSX users should install
 [MacVim](http://code.google.com/p/macvim/).
 
-The recommanded way ofinstallating MacVim is using
+The recommanded way of installing MacVim is using
 [Homebrew](http://mxcl.github.com/homebrew/), but before installing
 MacVim you need to use system-wide ruby, if you're using **rvm** `rvm
 use system` switches to system ruby, if you're using **rbenv** `rbenv
