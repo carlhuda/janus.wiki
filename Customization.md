@@ -1,11 +1,5 @@
 # Customization
 
-# The **master** branch
-
-TODO
-
-# The **experimental** branch
-
 ## ~/.vimrc.before
 
 This file is sourced before any other file or plugin. Janus core is
