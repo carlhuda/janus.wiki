@@ -39,3 +39,9 @@ Call it with
 ```bash
 define_vim_wrappers
 ```
+
+## Using 'rvm system do'
+You can also use 'rvm system do ...' to accomplish this. For example, with a homebrew-installed MacVim and rvm defaulted to Ruby 1.9.3, I use the following:
+```bash
+alias mvim='rvm system do /usr/local/bin/mvim $@'
+```
