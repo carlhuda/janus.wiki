@@ -42,12 +42,13 @@ using [Vim-scripts Github mirror](https://github.com/vim-scripts).
 ## Disabling a plugin
 
 Janus makes it easy to disable any included plugin, color-scheme,
-lang etc. Disabling a plug-in is done within your `~/.vimrc.before`
-file using the __janus#disable_plugin()__ method. This methods takes
-two arguments: the plugin name and optionally the __reason__ for
-disabling the plugin. If __reason__ is given, all bindings that
-__Janus__ binds to the plugin will still be bind but the action will
-just be an echo that the plugin is disabled. For example:
+lang etc. Disabling a plug-in is done only within your `~/.vimrc.before`
+file using the __janus#disable_plugin()__ method. This does not work 
+in `~/.gvimrc.before`. This methods takes two arguments: the plugin 
+name and optionally the __reason__ for disabling the plugin. If 
+__reason__ is given, all bindings that __Janus__ binds to the plugin 
+will still be bind but the action will just be an echo that the plugin
+ is disabled. For example:
 
 Janus adds the binding `<C-t>` or `<D-t>` on MacVim to open the `Command-t`
 plugin which requires Vim built with `ruby` support. If your Vim is not
