@@ -84,3 +84,37 @@ call janus#disable_plugin('command-t', "I don't like it")
 " Disable Hammer because it doesn't work and remove the bindings
 call janus#disable_plugin('hammer')
 ```
+
+## Customizing Snippets
+
+The [snippets](https://github.com/honza/snipmate-snippets) that come with Janus are very extensive, but part of the allure of vim is being able to customize your setup.  Adding snippets to Janus is really simple.  
+
+If you haven't already setup a `~/.janus` directory, go ahead and do so.
+  
+    mkdir ~/.janus
+
+snipMate will hunt for a snippets directory in the sub directories of `~/.janus` (but not at the root level).  So, make a directory 
+
+    mkdir -p ~/.janus/mysnippets/snippets # mysnippets can be whatever you like
+
+Then place a blank `_.snippets` file in that directory to signal that
+it's a directory with snippets in it:
+
+    touch ~/.janus/mysnippets/snippets/_.snippets
+
+You can now create snippets in your new snippets directory (~/.janus/mysnippets/snippets) following the regular [snipMate help file](https://github.com/garbas/vim-snipmate/blob/master/doc/snipMate.txt) instructions.
+
+**Creating Snippets That Already Exist In Janus**
+
+You'll likely run into creating a snippet that already exists in Janus's
+core snippets.  If this happens, Vim will simply prompt you and ask
+which snippet you want to use. 
+
+If you run into this often, you may find it annoying and prefer to
+exclude all of Janus' snippets.  This is easily done by using the
+disable plugin function in your `~/.vimrc.before` file:
+
+    call janus#disable_plugin('snipmate-snippets') 
+
+Of course, you could continue even further by following the steps
+above and create another custom snippets directory, but instead clone the [ honza ](https://github.com/honza/snipmate-snippets) repo in it and manually edit those snippets.  It's Vim...it's up to you!
