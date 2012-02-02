@@ -12,4 +12,4 @@ cd ~/.vim; for submodule in `git submodule | grep -v core | awk '{print $2}'`; d
 done
 ```
 
-and then enabling plugin by plugin until you narrow down the problematic ones, **Hint**: You most likely find the plugins `command-t`, `hammer` and/or `syntastic` to be the source of problems.
+and then enabling plugin by plugin until you narrow down the problematic ones, **Hint**: You most likely find the `syntastic` plugin to be the source of problems.
