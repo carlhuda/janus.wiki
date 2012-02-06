@@ -19,7 +19,7 @@ any plugin.
 
 This is useful for re-mapping some of the bindings to your
 liking, setting the colorscheme, changing the `encoding` or the
-`expandtab`, ect.
+`expandtab`, etc.
 
 ## Adding a new plugin, color-scheme, ...
 
