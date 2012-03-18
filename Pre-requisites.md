@@ -20,10 +20,6 @@ $ brew install macvim
 If you don't use Homebrew, you can still download it
 [here](https://github.com/b4winckler/macvim/downloads).
 
-Take a look at the [Pre-requisites wiki
-page](https://github.com/carlhuda/janus/wiki/Pre-requisites) for more
-information.
-
 ## Linux
 
 ### Ubuntu
