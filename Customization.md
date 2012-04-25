@@ -31,6 +31,10 @@ plugin will be loaded instead. If you have a new version (or another
 fork) of a plugin, just add it to your `~/.janus` folder and it will be
 loaded first.
 
+_Note:_ Plugins must be added within a containing directory, and not the bare
+`my_plugin.vim` file (as would be done in with Vim in `~/.vim/plugin/`).
+Ex. `~/.janus/vim-gnupg/gnupg.vim`, not `~/.janus/gnupg.vim`.
+
 Keeping the `~/.janus` folder separate from the janus checkout in `.vim`
 lets you manage this folder of your own customizations separately,
 making it easier to duplicate your setup on multiple machines.
