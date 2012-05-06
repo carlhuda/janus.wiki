@@ -2,7 +2,7 @@
 
 The distribution is designed to work with Vim >= 7.3.
 
-The distribution also require `ack`, `pep8`, `ctags`, `ruby` and `rake`,
+The distribution also require `ack`, `ctags`, `ruby` and `rake`,
 for the most comfortable experience, use the GUI version of Vim. Linux
 users should install `gvim`, OSX users should install
 [MacVim](http://code.google.com/p/macvim/), the recommended way of
@@ -25,7 +25,7 @@ If you don't use Homebrew, you can still download it
 ### Ubuntu
 
 ```bash
-$ sudo apt-get install ruby-dev rake exuberant-ctags ack-grep pep8
+$ sudo apt-get install ruby-dev rake exuberant-ctags ack-grep
 ```
 
 ### OpenSuSe
@@ -39,6 +39,3 @@ $ sudo zypper install ruby rubygems rubygem-rake ctags
 ```bash
 $ sudo pacman -S gvim ctags ruby ack
 ```
-
-You also need to install
-[__pep8__](https://aur.archlinux.org/packages.php?ID=30140) from AUR.
