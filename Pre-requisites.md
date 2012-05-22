@@ -2,7 +2,7 @@
 
 The distribution is designed to work with Vim >= 7.3.
 
-The distribution also require `ack`, `ctags`, `ruby` and `rake`,
+The distribution also require `ack`, `ctags`, `git`, `ruby` and `rake`,
 for the most comfortable experience, use the GUI version of Vim. Linux
 users should install `gvim`, OSX users should install
 [MacVim](http://code.google.com/p/macvim/), the recommended way of
