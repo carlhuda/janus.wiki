@@ -23,24 +23,39 @@ liking, setting the colorscheme, changing the `encoding` or the
 
 ## Adding a new plugin, color-scheme, ...
 
-If you would like to add a new plugin, color scheme, or anything else,
-you can add it as a plugin to a `~/.janus` folder. This custom group
+Create a `~/.janus` directory for your custom additions. These
 will be loaded before any other group, except of course the __core__
 group. This will ensure that your version of any already-installed
-plugin will be loaded instead. If you have a new version (or another
-fork) of a plugin, just add it to your `~/.janus` folder and it will be
-loaded first.
+plugins will be loaded instead. 
 
-_Note:_ Plugins must be added within a containing directory, and not the bare
-`my_plugin.vim` file (as would be done in with Vim in `~/.vim/plugin/`).
-Ex. `~/.janus/vim-gnupg/gnupg.vim`, not `~/.janus/gnupg.vim`.
+To add customizations or add more Vim plugins, create a `~/.janus`
+directory and add your plugins there, either with a `git clone` or by 
+adding submodules to your own git repository there. This directory is 
+treated like a normal pathogen directory. An example of adding a plugin:
+
+```bash
+$ cd ~/.janus
+$ git clone https://github.com/vim-scripts/Rename2.git rename2
+```
+
+Or, if you have a git repository in `~/.janus`, you can use a submodule:
+
+```bash
+$ cd ~/.janus
+$ git submodule add https://github.com/vim-scripts/Rename2.git rename2
+```
+
+_Note:_ Plugins must be added within a containing directory as would be
+done by the git commands above, and not the bare `my_plugin.vim` file 
+(as would be done in with Vim in `~/.vim/plugin/`).
+Ex. `~/.janus/vim-gnupg/plugin/gnupg.vim`, not `~/.janus/gnupg.vim`.
 
 Keeping the `~/.janus` folder separate from the janus checkout in `.vim`
 lets you manage this folder of your own customizations separately,
 making it easier to duplicate your setup on multiple machines.
 
 Even if not every vim-script hosted on `vim.org` has a git repository
-(by the author or a mirror), you can easily get a git repository for it
+(by the author or a mirror), you can easily cro a git repository for it
 using [Vim-scripts Github mirror](https://github.com/vim-scripts).
 
 ## Disabling a plugin
