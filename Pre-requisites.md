@@ -25,7 +25,7 @@ If you don't use Homebrew, you can still download it
 ### Ubuntu
 
 ```bash
-$ sudo apt-get install ruby-dev rake exuberant-ctags ack-grep
+$ sudo apt-get install ruby-dev rake exuberant-ctags ack-grep libopenssl-ruby
 ```
 
 ### OpenSuSe
