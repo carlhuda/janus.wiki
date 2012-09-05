@@ -27,6 +27,15 @@ If you don't use Homebrew, you can still download it
 ```bash
 $ sudo apt-get install ruby-dev rake exuberant-ctags ack-grep
 ```
+On 12.04, if using rvm, the following is required: (assuming 1.9.3)
+
+```bash
+$ rvm pkg install openssl  
+$ rvm install 1.9.3 --with-openssl-dir=$HOME/.rvm/usr  
+$ rvm use 1.9.3 --default  
+$ rmdir $rvm_path/usr/ssl/certs
+$ ln -s /etc/ssl/certs $rvm_path/usr/ssl
+```
 
 ### OpenSuSe
 
