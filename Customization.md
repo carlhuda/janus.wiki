@@ -106,7 +106,7 @@ call janus#disable_plugin('hammer')
 
 ## Customizing Snippets
 
-The [snippets](https://github.com/honza/snipmate-snippets) that come with Janus are very extensive, but part of the allure of vim is being able to customize your setup.  Adding snippets to Janus is really simple.  
+The [snippets](https://github.com/honza/vim-snippets) that come with Janus are very extensive, but part of the allure of vim is being able to customize your setup.  Adding snippets to Janus is really simple.  
 
 If you haven't already setup a `~/.janus` directory, go ahead and do so.
   
