@@ -136,4 +136,4 @@ disable plugin function in your `~/.vimrc.before` file:
     call janus#disable_plugin('snipmate-snippets') 
 
 Of course, you could continue even further by following the steps
-above and create another custom snippets directory, but instead clone the [ honza ](https://github.com/honza/snipmate-snippets) repo in it and manually edit those snippets.  It's Vim...it's up to you!
+above and create another custom snippets directory, but instead clone the [ honza ](https://github.com/honza/vim-snippets) repo in it and manually edit those snippets.  It's Vim...it's up to you!
