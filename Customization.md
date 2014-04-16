@@ -121,7 +121,7 @@ it's a directory with snippets in it:
 
     touch ~/.janus/mysnippets/snippets/_.snippets
 
-You can now create snippets in your new snippets directory (~/.janus/mysnippets/snippets) following the regular [snipMate help file](https://github.com/garbas/vim-snipmate/blob/master/doc/snipMate.txt) instructions.
+You can now create snippets in your new snippets directory (~/.janus/mysnippets/snippets) following the regular [snipMate help file](https://raw.githubusercontent.com/garbas/vim-snipmate/master/doc/SnipMate.txt) instructions.
 
 **Creating Snippets That Already Exist In Janus**
 
