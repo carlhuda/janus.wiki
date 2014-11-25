@@ -37,7 +37,7 @@ $ rmdir $rvm_path/usr/ssl/certs
 $ ln -s /etc/ssl/certs $rvm_path/usr/ssl
 ```
 
-### OpenSuSe
+### OpenSuse
 
 ```bash
 $ sudo zypper install ruby rubygems rubygem-rake ctags
