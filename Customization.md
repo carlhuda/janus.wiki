@@ -58,6 +58,8 @@ Even if not every vim-script hosted on `vim.org` has a git repository
 (by the author or a mirror), you can easily cro a git repository for it
 using [Vim-scripts Github mirror](https://github.com/vim-scripts).
 
+The list of color schemes can be found in the [`color`](https://github.com/carlhuda/janus/tree/master/janus/vim/colors) directory.
+
 ## Disabling a plugin
 
 Janus makes it easy to disable any included plugin, color-scheme,
