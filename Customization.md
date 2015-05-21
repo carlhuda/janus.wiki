@@ -54,6 +54,15 @@ Keeping the `~/.janus` folder separate from the janus checkout in `.vim`
 lets you manage this folder of your own customizations separately,
 making it easier to duplicate your setup on multiple machines.
 
+To override a color theme bundled with janus or plugin that cannot be 
+loaded twice, you can place your plugin in `~/.janus.before`. For 
+example:
+
+```bash
+$ cd ~/.janus.before
+$ git clone https://github.com/jnurmine/Zenburn.git
+```
+
 Even if not every vim-script hosted on `vim.org` has a git repository
 (by the author or a mirror), you can easily cro a git repository for it
 using [Vim-scripts Github mirror](https://github.com/vim-scripts).
