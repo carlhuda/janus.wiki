@@ -13,3 +13,12 @@ done
 ```
 
 and then enabling plugin by plugin until you narrow down the problematic ones, **Hint**: You most likely find the `syntastic` plugin to be the source of problems.
+
+## Nothing Works in Neovim!
+By default, Janus follows the conventions for classic Vim. If you want this to work with Neovim, you'll have to do the following:
+
+```
+ln -s ~/.vim ~/.config/nvim
+```
+
+Neovim changed the [location of its configuration files](https://neovim.io/doc/user/vim_diff.html#nvim-configuration).
