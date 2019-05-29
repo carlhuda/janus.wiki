@@ -48,3 +48,9 @@ $ sudo zypper install ruby rubygems rubygem-rake ctags
 ```bash
 $ sudo pacman -S gvim ctags ruby ack
 ```
+
+### CentOS 7 / RHEL 7
+
+```bash
+$ sudo yum -y install ruby rubygem-rake ruby-devel ack ctags git
+```
